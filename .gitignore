@@ -1,0 +1,13 @@
+# Credenciales de la base de datos
+src/main/resources/db.properties
+
+# Archivos generados por Maven
+target/
+
+# Configuración de herramientas
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
